@@ -1,0 +1,11 @@
+<div class="about-container">
+  <h2>About Angular</h2>
+  <p class="intro">Angular is a powerful framework for building dynamic web applications. Here are key features you'll learn:</p>
+  
+  <div class="features-grid">
+    <div class="feature-card" *ngFor="let feature of features">
+      <h3>{{ feature.title }}</h3>
+      <p>{{ feature.description }}</p>
+    </div>
+  </div>
+</div>
